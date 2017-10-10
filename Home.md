@@ -1,1 +1,1 @@
-[test](http://blog.csdn.net/zuolongsnail/article/details/8167606)
+[GitHub上Markdown基本使用](http://www.yaosansi.com/post/markdown-on-github/)
