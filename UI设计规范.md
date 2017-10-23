@@ -1,0 +1,1 @@
+[Android UI界面设计规范](http://www.25xt.com/android)
