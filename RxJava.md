@@ -32,5 +32,9 @@ This module adds the minimum classes to RxJava that make writing reactive compon
 
 因为学习了有20个操作符，可能一篇文章过于臃肿，所以打算写成系列文章，本文中所有的操作符使用，都写在了一个demo中，已上传至github
 
-6,
+6, [RxLifecycle](https://github.com/trello/RxLifecycle):  
+This library allows one to automatically complete sequences based on a second lifecycle stream.
+This capability is useful in Android, where incomplete subscriptions can cause memory leaks.
+
+7,
 
