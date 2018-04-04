@@ -2,5 +2,9 @@
 RxJava 2 Android Examples - Migration From RxJava 1 to RxJava 2 - How to use RxJava 2 in Android
 
 2, [RxJava2Examples](https://github.com/nanchen2251/RxJava2Examples)
-RxJava2 Examples —— 这可能是从 RxJava1 跳到 RxJava2（学习 RxJava2 ）最好的例子 Demo
+[RxJava2 Examples](https://www.jianshu.com/p/a93c79e9f689) —— 这可能是从 RxJava1 跳到 RxJava2（学习 RxJava2 ）最好的例子 Demo
 
+3, [Rxjava2Tutorial](https://github.com/fengchuanfang/Rxjava2Tutorial)
+An introductory [tutorial](https://www.jianshu.com/p/15b2f3d7141a) for Rxjava2
+
+4, []()
