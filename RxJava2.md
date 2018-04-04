@@ -8,3 +8,5 @@ RxJava 2 Android Examples - Migration From RxJava 1 to RxJava 2 - How to use RxJ
 An introductory [tutorial](https://www.jianshu.com/p/15b2f3d7141a) for Rxjava2
 
 4, [手把手教你使用 RxJava 2.0](https://www.jianshu.com/p/d149043d103a)
+
+5, [给初学者的RxJava2.0教程](https://www.jianshu.com/p/464fa025229e)
