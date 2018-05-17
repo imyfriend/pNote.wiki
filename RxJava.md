@@ -36,5 +36,8 @@ This module adds the minimum classes to RxJava that make writing reactive compon
 This library allows one to automatically complete sequences based on a second lifecycle stream.
 This capability is useful in Android, where incomplete subscriptions can cause memory leaks.
 
-7,
+7, [RxPermissions](https://github.com/imyfriend/RxPermissions):  
+Android runtime permissions powered by RxJava2
+
+8,  
 
