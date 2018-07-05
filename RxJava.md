@@ -39,5 +39,9 @@ This capability is useful in Android, where incomplete subscriptions can cause m
 7, [RxPermissions](https://github.com/imyfriend/RxPermissions):  
 Android runtime permissions powered by RxJava2
 
-8,  
+8, [RxActivityResult](https://github.com/imyfriend/RxActivityResult):  
+A reactive-tiny-badass-vindictive library to break with the OnActivityResult implementation as it breaks the observable chain.
+
+9， [RxCache](https://github.com/imyfriend/RxCache):  
+Reactive caching library for Android and Java
 
